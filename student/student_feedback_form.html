@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Feedback Form | NUES Laguna</title>
+
+        
+    
+    <link rel="stylesheet" href="student_feedback_form.css">
+
+        <title>FEEDBACK FORM</title>
+
+
+    </head>
+<body>
+    <header class="header">
+
+        
+
+        <div class="logo_container">
+        <img src="https://national-u.edu.ph/wp-content/uploads/2018/12/NU-Shield_FC_RGB_POS_AW.png" class="logo" alt="Logo"> 
+        <h1>NU LAGUNA</h1>
+    </div>
+
+    <div class="menuToggle"> </div>        
+
+<nav>
+    <ul>
+        <li>
+            <a href="student_events.html">EVENTS</a>
+            <ul class="dropdown">
+                <li><a href="student_events_dept/sea_student.html">SEA</a></li>
+                <li><a href="student_events_dept/sabm_student.html">SABM</a></li>
+                <li><a href="student_events_dept/sas_student.html">SAS</a></li>
+                <li><a href="student_events_dept/scs_student.html">SCS</a></li>
+            </ul>
+        </li>
+        <li><a href="feedback_student.html">FEEDBACK</a></li>
+        <li><a href="../logout.html">LOGOUT</a></li>
+    </ul>
+</nav>
+
+    </header>
+
+    <script src="student_feedback_form.js"></script>
+
+    <div class="ontop">
+        <form action="submitted_feedback.php" target="_blank" method="post">
+            <div class="satisfactory">
+                <h4>Please rate your satisfaction with...</h4>
+                <h4>1 - Highly Satisfied</h4>
+                <h4>2 - Satisfied</h4>
+                <h4>3 - Satisfied nor Dissatisfied</h4>
+                <h4>4 - Dissatisfied</h4>
+                <h4>5 - Highly Dissatisfied</h4>
+            </div>
+    
+            
+         <div class="form-container"> 
+            <div class="column" id="questions-column">
+
+            
+
+                <div class="question1">
+                    
+                    <label for="q1">Were you satisfied with the quality of the content?</label>              
+                </div>
+
+            <div class="question2">
+                <label for="q2"> How satisfied were you with the speakers and sessions at our event?</label>
+            </div>
+
+            <div class="question3">
+                <label for="q3">How useful was the event?</label>
+            </div>
+
+            <div class="question4">
+                <label for="q4">How likely would you be to attend our events in the future?</label>
+            </div>
+
+            <div class="question5">
+                <label for="q5">Rate your overall satisfaction</label>
+            </div>
+            </div>
+    
+            <div class="column" id="radio-column">
+
+                <div class="rate">
+                    <h4>1 </h4>
+                    <h4>2</h4>
+                    <h4>3</h4>
+                    <h4>4</h4>
+                    <h4>5</h4>
+                </div>
+                <div class="question1">
+
+                    <input type="radio" id="q1" name="r1" value="HS">
+                    <input type="radio" id="q1" name="r1" value="SD">
+                    <input type="radio" id="q1" name="r1" value="SND">
+                    <input type="radio" id="q1" name="r1" value="DS">
+                    <input type="radio" id="q1" name="r1" value="HD">
+
+                </div>
+                <div class="question2">
+                    <input type="radio" id="q2" name="r2" value="HS">
+                    <input type="radio" id="q2" name="r2" value="SD">
+                    <input type="radio" id="q2" name="r2" value="SND">
+                    <input type="radio" id="q2" name="r2" value="DS">
+                    <input type="radio" id="q2" name="r2" value="HD">
+                </div>
+                <div class="question3">
+                    <input type="radio" id="q3" name="r3" value="HS">
+                    <input type="radio" id="q3" name="r3" value="SD">
+                    <input type="radio" id="q3" name="r3" value="SND">
+                    <input type="radio" id="q3" name="r3" value="DS">
+                    <input type="radio" id="q3" name="r3" value="HD">
+                </div>
+                <div class="question4">
+                    <input type="radio" id="q4" name="r4" value="HS">
+                    <input type="radio" id="q4" name="r4" value="SD">
+                    <input type="radio" id="q4" name="r4" value="SND">
+                    <input type="radio" id="q4" name="r4" value="DS">
+                    <input type="radio" id="q4" name="r4" value="HD">
+                </div>
+                <div class="question5">
+                    <input type="radio" id="q5" name="r5" value="HS">
+                    <input type="radio" id="q5" name="r5" value="SD">
+                    <input type="radio" id="q5" name="r5" value="SND">
+                    <input type="radio" id="q5" name="r5" value="DS">
+                    <input type="radio" id="q5" name="r5" value="HD">
+                </div>
+            </div>
+        </div>  
+            <br>
+            <br>
+            <h4>Suggestions:</h4><br>
+            <textarea name="message" rows="" cols=""></textarea>
+    
+            <br>
+    
+            <div class="button-container">
+                <input type="submit" value="Submit" class="sbmt">
+            </div>
+            
+        </form>
+    </div>
+</body>
+</html>

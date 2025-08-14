@@ -1,0 +1,125 @@
+body {   
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    position: relative; 
+}
+
+/* Add a pseudo-element to apply the background image */
+body::before {
+    content: "";
+    background-image: url('https://national-u.edu.ph/wp-content/uploads/2022/03/nu-laguna-hero.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    filter: blur(3px); /* Apply a blur effect */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Place it behind the content */
+}
+.container {
+    display: flex;
+    align-items: center;
+    flex-direction: column; /* Added */
+    text-align: center; /* Added */
+}
+
+img {
+   width: 100%; 
+   max-width: 400px;
+   height: 100%; 
+   margin-bottom: -70px;
+}
+
+.login-box {
+    background: linear-gradient(to top, #000067 0%, #34418E 100%);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px 20px;
+    min-width: 200px;
+    max-width: 300px;
+    text-align: center;
+    margin: 20px 20px;    
+    justify-content: center; 
+}
+.form-group input,
+.form-group select,
+.form-group button {
+    width: 100%; 
+    box-sizing: border-box; 
+    justify-content: center; 
+    
+}
+
+@media (min-width: 800px) {
+    .container {
+        margin: 50px;
+        flex-direction: row; 
+        justify-content: center; 
+    }
+    
+    .login-box {
+        margin-right: 50px;
+        max-width: 300px;
+        width: 100%;
+        padding: 50px;
+    }
+    img {
+       
+        max-width: 600px;
+        min-width: 400px;
+        justify-content: center; 
+        margin-bottom: 0;
+    }
+
+    
+}
+.form-group {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+.form-group select {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 1px solid #000067;
+    color:  #000067;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+
+
+.form-group input {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 100%;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 1px solid #000067;
+    color:  #000067;
+    border-radius: 10px;
+
+}
+
+
+.form-group button {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #FFD72A;
+    color:  #000067;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+
+    
+}
+

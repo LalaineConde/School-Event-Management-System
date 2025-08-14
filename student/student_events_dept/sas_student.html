@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAS Department Page| NUES Laguna</title>
+
+    <link rel="stylesheet" href="sas_student.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.10.2/fullcalendar.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.10.2/fullcalendar.min.js"></script>
+</head>
+<body>
+    <header>
+
+        <div class="logo_container">
+        <img src="https://national-u.edu.ph/wp-content/uploads/2018/12/NU-Shield_FC_RGB_POS_AW.png" class="logo" alt="Logo"> 
+        <h1>NU LAGUNA</h1>
+    </div>
+
+    <div class="menuToggle"> </div>        
+
+<nav>
+    <ul>
+        <li>
+            <a href="../student_events.html">EVENTS</a>
+            <ul class="dropdown">
+                <li><a href="sea_student.html">SEA</a></li>
+                <li><a href="sabm_student.html">SABM</a></li>
+                <li><a href="sas_student.html">SAS</a></li>
+                <li><a href="scs_student.html">SCS</a></li>
+            </ul>
+        </li>
+        <li><a href="../feedback_student.html">FEEDBACK</a></li>
+        <li><a href="../../logout.html">LOGOUT</a></li>
+    </ul>
+</nav>
+
+    </header>
+
+    <div class="example">
+        <div class="heading-container">
+            <h1 id="editableHeading4">SAS Events</h1>
+        </div>
+    </div>
+
+    <div class="registerlink-container">
+        <h4 type="text" id="registerlink-input4" placeholder="Registration Link"><a href="../student_registration_form.html" target="_blank">Registration Link</a></h4>
+    </div>
+
+
+        <div class="image-container center">
+            <img src="https://national-u.edu.ph/wp-content/uploads/2018/12/cropped-NU-Shield_FC_RGB_POS_AW.png" id="uploadedImage" alt="Uploaded Image">
+        </div>
+
+
+        <div class="link-container">
+            <h4 type="text" id="link-input4" placeholder="Enter Link URL"><a href="https://www.facebook.com/NULagunaCAS" target="_blank">https://www.facebook.com/NULagunaCAS</a></h4>
+        </div>
+
+    
+
+    <div class="calendar">
+        <h2>Calendar</h2>
+        <div id="calendar"></div>
+    </div>
+
+
+    <script src="sas_student.js"></script>
+</body>
+</html>
